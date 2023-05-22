@@ -66,6 +66,7 @@ The following criteria can be envisioned for a program to incorporate upload fro
 1. consumed power does not become negative and preferably does not become lower than the average consumed power
 2. generated and consumed energyshow smooth curves
 3. day totals for generated and consumed energy are equal to the totals as reported by sems portal and the smart meter
+1. occasionally missed smes portal data should not invalidate the data
 4. data should be valid when the program is (re)started irrespective of the time of day
 
 
